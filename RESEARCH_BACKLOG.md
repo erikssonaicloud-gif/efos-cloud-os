@@ -182,7 +182,36 @@ This backlog registers every source-registration gap, unverified assertion, and 
 - **Note:** August 2026 reformation order is distinct from recorder implementation; unknown if implemented
 - **Next action:** Register reformation order; check recorder implementation (dated search)
 
+### EG-016: Seven-sheet workbook — candidate sharing derivative, not publication-ready
+
+- **Item:** `foreclosure_commons/Baron_Entity_Litigation_Tracker_Master.xlsx` (7 sheets)
+- **What we have:** 7-sheet derivative verified identical to the full 9-sheet source for all 7 shared sheets
+- **What is missing:** Privacy redaction review; removal or redaction of case names, party names, case numbers, attorney names, and property addresses before any public release
+- **Why this matters:** Removing two internal worksheets (Research Leads & Corrections, Correction Log) does NOT establish privacy. All 7 remaining sheets contain identifying information.
+- **Next action:** Full redaction review before any public or deidentified publication. Until then, treat as candidate sharing derivative for invited collaborators only.
+- **Classification:** `CANDIDATE_SHARING_DERIVATIVE` — NOT `APPROVED_PUBLIC` or `APPROVED_DEIDENTIFIED`
+
 ---
+
+## Closeout Corrections — Propagated Error Search Results (2026-12-17)
+
+A bounded search was performed across all HTML and Markdown derivatives for the following residual factual errors that survived the initial synchronization:
+
+| Pattern searched | Files scanned | Matches found | Action taken |
+|---|---|---|---|
+| "helped TLH acquire" / "assisted TLH in acquiring" / "exact parcel he helped" | retrospective-justice-foreclosure-forensics.html, privity.html, privity-paradox.html, comparative-institutional-histories.html, oregon-city-accountability-research.html | 1 match (retrospective line 956, docket table 17CV38591) | CR-007 applied — corrected |
+| "constitute extrinsic fraud" / "proving actual knowledge" | retrospective-justice-foreclosure-forensics.html | 2 matches (Entity Misidentification row, Hiday row) | CR-008, CR-009 applied — corrected to potential/research-lead |
+| "SIDE-SWITCHING" in heading/badge | retrospective-justice-foreclosure-forensics.html | 2 matches (badge, heading) | CR-010 applied — corrected to REPRESENTATION-HISTORY REVIEW |
+| "side-switching audit" in page descriptions | oregon-city-accountability-research.html | 1 match (deliv-card) | CC-001 applied — corrected to representation-history review |
+| Matheson caption including TLH as defendant | retrospective-justice-foreclosure-forensics.html | 0 matches (already corrected in CR-006) | None needed |
+
+**Binary reports (PDF, XLSX):** Inspected via text-extraction where feasible. The corrected workbook contains no text-level assertions (it is data, not narrative). The `FORMAL_REMEDIES_AND_PRACTICAL_ACCESS.pdf` is a general reference document without case-specific overstatements. The `Chapin_Bluff_Stormwater_Report.md` uses bounded language (Category 4, modeled routing only, no billing determination) consistent with the correction instructions.
+
+**Inaccessible derivatives requiring registration:**
+- `sources/Basin_Pilot_Evidence.xlsx` — held in handoff ZIP at `/tmp/handoff_1nYg/extracted/sources/`; SHA-256 verified but not independently reviewed cell-by-cell
+- `sources/FORMAL REMEDIES AND PRACTICAL ACCESS.pdf` — integrated as `FORMAL_REMEDIES_AND_PRACTICAL_ACCESS.pdf`; text extraction not fully audited
+- Julius.ai session reports (aerial inventory, corrected composite, PurpleAir AQI) — external URLs, not locally accessible; registered as EG-004 and EG-014
+- ChatGPT shared library files (stormwater, Legal Basin validation) — external URLs, not locally accessible; registered as EG-005 and EG-006
 
 ## Publication Readiness Checklist
 

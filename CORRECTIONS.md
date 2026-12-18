@@ -114,6 +114,60 @@ This correction log documents every substantive change applied during the 2026-1
 The publication workbook (`foreclosure_commons/Baron_Entity_Litigation_Tracker_Master.xlsx`) was replaced with a 7-sheet derivative of the corrected 9-sheet workbook. The corrections documented in the Correction Log sheet (56 total entries across Case Master, Myers Conflict Map, Bankruptcy Events, Entity & Person Reference, Fite LLC BK Key Docs, Myers Pleadings Inventory, and Contradictory Positions) are already applied in the corrected workbook's respective sheets. The internal 9-sheet version with Research Leads & Corrections and Correction Log sheets is preserved at:
 `/home/annika/Evidence_Vault/Internal_Research/Baron_Litigation_Tracker_Corrected_FULL_9SHEET_20261207.xlsx`
 
+## Closeout Corrections (2026-12-17, applied on top of sync commit 02f0b76)
+
+These corrections were applied after independent verification by ChatGPT via Remote Desktop Commander, which identified residual overstatements surviving in the docket table and subsection headings.
+
+### Correction CR-007 — Removed residual 'helped acquire' assertion in 17CV38591 docket row
+
+**File:** `retrospective-justice-foreclosure-forensics.html`
+**Location:** Docket table — 17CV38591 row (Convergence cell)
+
+**Assertion removed:**
+> "Myers prosecuted foreclosure against his own former client TLH on the exact parcel he helped TLH acquire in 15-35133-rld7, dismissing the identical Accounting counterclaim he authored in Phase 1"
+
+**Replacement:**
+> "Myers prosecuted foreclosure on a parcel acquired in 15-35133-rld7 where prior representation of the Baron entities in separate matters is established — no identified Myers participation in the acquisition itself; dismissal of the Accounting counterclaim follows the Phase 1 pattern. Consent, confidential-information use, and knowledge of individual bankruptcies remain unverified."
+
+**Evidence basis:** Same as CR-001 — the Correction Log (Case Master J111) and Bankruptcy Events G3 confirm no identified Myers involvement in the acquisition.
+
+### Correction CR-008 — Removed categorical extrinsic-fraud conclusion
+
+**File:** `retrospective-justice-foreclosure-forensics.html`
+**Location:** Side-by-side table — Entity Misidentification row (significance column)
+
+**Assertion removed:**
+> "Under Harmon v. Meyer (146 Or App 295) and Heritage Props., LLC v. Wells Fargo (318 Or App 480), undisclosed conflicts and entity misidentification constitute extrinsic fraud under ORCP 71 C."
+
+**Replacement:**
+> "Harmon v. Meyer (146 Or App 295) and Heritage Props., LLC v. Wells Fargo (318 Or App 480) are the doctrinal framework for potential extrinsic-fraud arguments under ORCP 71 C. Whether undisclosed conflicts and entity misidentification constitute established extrinsic fraud in this case remains a research hypothesis, not an adjudicated finding."
+
+### Correction CR-009 — Removed 'proving actual knowledge' conclusion in Hiday row
+
+**File:** `retrospective-justice-foreclosure-forensics.html`
+**Location:** Docket table — 18CV51697 row
+
+**Assertion removed:**
+> "Judicial Estoppel & Entity Knowledge Proof ... proving actual knowledge that TLH was a standalone entity and refuting the 'nka FITE' representation in 17CV38591."
+
+**Replacement:**
+> "Judicial Estoppel & Entity Knowledge Evidence ... potential inconsistency with the 'nka FITE' representation in 17CV38591. Whether this establishes actual knowledge of standalone entity status, or reflects different counsel or separate client instructions, remains a research lead to be resolved against the docket records."
+
+### Correction CR-010 — Corrected subsection 3.1 heading and badge terminology
+
+**File:** `retrospective-justice-foreclosure-forensics.html`
+**Location:** Subsection 3.1 — badge and heading
+
+**Assertion removed:**
+> Badge: "FORENSIC ANOMALY · ORPC 1.9 & ORPC 3.3 SIDE-SWITCHING AUDIT"
+> Heading: "3.1 The Institutional Side-Switching Paradox: From Arguing Brandrup v. ReconTrust & Defending the Baron Portfolio to Prosecuting Foreclosures Against the Same Client"
+
+**Replacement:**
+> Badge: "FORENSIC ANOMALY · ORPC 1.9 & ORPC 3.3 REPRESENTATION-HISTORY REVIEW"
+> Heading: "3.1 The Representation History Question: From Arguing Brandrup v. ReconTrust & Representing Baron Portfolio Entities to Prosecuting Foreclosures Against the Same Portfolio"
+
+**Reason:** "Side-switching" prejudges the outcome (implies proven misconduct) while the underlying conflict elements remain unverified in the inspected record.
+
 ## Corrections NOT made (out of scope per authorization)
 
 - No changes to legal pleadings (per START_HERE.md: "No changes to legal pleadings")
@@ -124,4 +178,52 @@ The publication workbook (`foreclosure_commons/Baron_Entity_Litigation_Tracker_M
 
 ## Validation
 
-All 6 corrections were verified against the Correction Log sheet in the corrected workbook. All 9 files in the handoff ZIP passed SHA256SUMS.txt verification. The corrected workbook's 7 substantive sheets have identical cell counts to the original existing workbook (674, 65, 64, 119, 51, 380, 34), confirming no data loss. The comparative-institutional-histories.html was copied as-is and already contains the Matheson chronology, Norby counterexample, and representation-scope correction.
+All 10 corrections (CR-001 through CR-010) were verified against the Correction Log sheet in the corrected workbook and the researcher's confirmed facts. All 9 files in the handoff ZIP passed SHA256SUMS.txt verification. The corrected workbook's 7 substantive sheets have identical cell counts to the original existing workbook (674, 65, 64, 119, 51, 380, 34), confirming no data loss. Cell-by-cell comparison via standard-library XLSX inspection confirmed the 7-sheet derivative is identical to the full 9-sheet source for all 7 shared sheets.
+
+## Closeout Page Corrections (2026-12-17)
+
+### CC-001 — Corrected ORPC 1.9 characterization in deliv-card
+
+**File:** `oregon-city-accountability-research.html`
+**Location:** Deliv-card for Retrospective Justice Engine
+
+**Old:** "the Brandrup / ORPC 1.9 side-switching audit"
+**New:** "the Brandrup / ORPC 1.9 representation-history review (prior client representation in separate matters; substantial relationship, consent, and confidential-information use unverified)"
+
+### CC-002 — Added environmental research links under Workstream 3
+
+**File:** `oregon-city-accountability-research.html`
+**Location:** Workstream 3 deliverables grid
+
+**Added:**
+- Stormwater Terrain Analysis (Integrated): `Chapin_Bluff_Stormwater_Report.md`
+- Basin Pilot Baseline (Frozen): `Basin_Pilot_Findings.md` + `FORMAL_REMEDIES_AND_PRACTICAL_ACCESS.pdf`
+- Aerial History (Awaiting Canopy Quantification): link to `forensic-microclimate.html`
+- PurpleAir AQI (Awaiting Primary Source): link to `forensic-microclimate.html`
+
+### CC-003 — Added comparative-institutional-histories.html link under Workstream 4
+
+**File:** `oregon-city-accountability-research.html`
+**Location:** Workstream 4 deliverables grid
+
+**Added:** Comparative Institutional Histories (Workstream 4 Companion) card with link to `comparative-institutional-histories.html`
+
+## Closeout Data Corrections (2026-12-17)
+
+### DC-001 — RESEARCH_MANIFEST.json corrected
+
+- Identified `/home/annika/projects/efos-cloud-os` as local canonical working location (NOT the public GitHub Pages URL)
+- Explicitly identified GitHub remote as PUBLIC
+- Described client-side passcode as a browsing gate, NOT confidentiality protection
+- Recorded separate paths and SHA-256 hashes for full nine-sheet workbook and seven-sheet derivative
+- Recomputed all manifest hashes against actual destination files
+- Corrected handoff ZIP hash from Basin_Pilot_Findings.md value to actual ZIP value
+- Distinguished verified source integrity from independently validated substantive findings
+- Classified seven-sheet workbook as CANDIDATE_SHARING_DERIVATIVE, NOT approved public or deidentified publication
+
+### DC-002 — RESEARCH_BACKLOG.md updated
+
+- Added EG-016 (seven-sheet workbook classification)
+- Added Closeout Corrections section documenting propagated-error search results
+- Registered inaccessible/unvalidated derivatives: Basin_Pilot_Evidence.xlsx, FORMAL_REMEDIES_AND_PRACTICAL_ACCESS.pdf, Julius.ai reports, ChatGPT shared library files
+
