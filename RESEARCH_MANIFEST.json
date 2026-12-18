@@ -162,7 +162,7 @@
       "id": "FI-003",
       "source": "sources/Basin_Pilot_Findings.md",
       "destination": "/home/annika/projects/efos-cloud-os/Basin_Pilot_Findings.md",
-      "sha256": "e17f6afab8f9a3a6bb3eb9b97850925ed2c5efafb93c88371cb79a73460e5a8",
+      "sha256": "e17f6afab8f9a3a6bb3eb9b978509825ed2c5efafb93c88371cb79a73460e5a8",
       "status": "Integrated — frozen pilot baseline, NOT a corrected data release",
       "evidence_class": "B (source-linked but not independently validated)",
       "notes": "26 documentary units, 25 coded handoffs, 6 review events. Seven repeated OC10 uses are dependent transmissions, not seven errors or independent checks."
