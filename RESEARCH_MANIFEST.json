@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "generated": "2026-12-17",
+  "sync_id": "accountability-research-v2",
+  "canonical_workspace": "https://erikssonaicloud-gif.github.io/efos-cloud-os/",
+  "internal_handoff_source": "/tmp/handoff_1nYg/extracted/EFOS_Complete_Synchronization_Handoff.zip",
+  "sha256_handoff_zip": "e17f6afab8f9a3a6bb3eb9b97850925ed2c5efafb93c88371cb79a73460e5a8",
+  "source_validation": "All 9 files in handoff ZIP verified against SHA256SUMS.txt — PASS",
+  "evidence_classes": {
+    "A-V": "Verified primary source (court filing, signed order, authenticated public record)",
+    "A-R": "Reconstructed from verified primary source data (computational model with source linkage)",
+    "B": "Secondary source / expert analysis not yet independently verified",
+    "C": "Unverified research lead, hypothesis, or anecdotal report — do not cite as fact"
+  },
+  "corrections_applied": [
+    {
+      "id": "CR-001",
+      "file": "retrospective-justice-foreclosure-forensics.html",
+      "location": "Subsection 3.1 — Narrative paragraph (lines ~828-833)",
+      "assertion_removed": "Myers 'helping Turning Leaf Homes III acquire the distressed residential parcel at 12054 Chapin Ct. out of the Garboden Chapter 7 bankruptcy estate'",
+      "replacement": "Myers served as company and litigation defense counsel for Baron portfolio entities across separate matters. Trustee Deed recorded 5/16/16 conveys Chapin parcel; grantee identity (TLH vs TLH III) requires reconciliation against deed. No identified Myers participation in Garboden acquisition.",
+      "evidence_class": "A-V (Trustee Deed Instrument No. 2016-031273) + C (grantee identity reconciliation pending)",
+      "reason": "Researcher confirmed no established prior representation or acquisition assistance by Myers concerning Chapin Court. The workbook's Correction Log (Case Master J111) states: '2016 estate acquisition; $5,000 agreement reported 1/28/16. Verify grantee against recorded trustee deed 2016-031273. No identified Myers involvement.'"
+    },
+    {
+      "id": "CR-002",
+      "file": "retrospective-justice-foreclosure-forensics.html",
+      "location": "Subsection 3.1 — Phase 2 paragraph (lines ~838-843)",
+      "assertion_removed": "Myers prosecuted foreclosures 'directly against his own former client (Turning Leaf Homes / Fite, LLC)' including 'on the exact same Oregon City property (17CV38591, 12054 Chapin Ct.) he had assisted TLH in acquiring'",
+      "replacement": "Myers initiated and prosecuted judicial foreclosures against Baron portfolio entities in separate matters. Prior representation of TLH and RenX in separate matters is established; substantial relationship, informed consent, use of confidential information, and knowledge of individual bankruptcies remain unverified. Earlier mortgage difficulties preceded recall activity.",
+      "evidence_class": "A-V (case inventory) + C (conflict elements unverified)",
+      "reason": "The Correction Log (Myers Conflict Map H7) states: 'Former-client issue for case-specific review; substantial relationship, consent and confidential information use not established.' The relationship is relevant but not proof of a substantially related matter."
+    },
+    {
+      "id": "CR-003",
+      "file": "retrospective-justice-foreclosure-forensics.html",
+      "location": "Side-by-side table — Client & Entity Identity row (lines ~848-851)",
+      "assertion_removed": "Phase 1 representation list included USBC 15-35133-rld7; significance column stated 'Direct side-switch adverse to former client on substantially related—and in 17CV38591, the identical—property transaction without informed consent'",
+      "replacement": "Phase 1 representation excludes 15-35133-rld7 and 17CV38591 acquisition; significance column reframed as former-client inquiry with unverified elements; no established lack of consent",
+      "evidence_class": "A-V (case inventory) + C (conflict analysis pending)",
+      "reason": "Myers Pleadings Inventory E3-E18 shows Phase 1 investor-side work 2014-2015; Bankruptcy Events sheet shows 2016 acquisition; no identified Myers participation. The Correction Log (Myers Conflict Map H3-H4) states earlier representation is relevant but relatedness to Garboden remains unestablished."
+    },
+    {
+      "id": "CR-004",
+      "file": "retrospective-justice-foreclosure-forensics.html",
+      "location": "Side-by-side table — Entity Misidentification row (lines ~868-871)",
+      "assertion_removed": "Phase 1 'Direct knowledge of TLH's corporate structure and acquisition of 12054 Chapin Ct.'",
+      "replacement": "Entity knowledge of TLH's corporate structure established by separate-matter representation; Chapin acquisition via bankruptcy trustee settlement; grantee identity requires reconciliation against Trustee Deed; no established direct transaction knowledge of Chapin acquisition",
+      "evidence_class": "A-V (corporate records) + C (grantee reconciliation pending)",
+      "reason": "Correction Log (Entity & Person Reference C6/E6) states: 'Related acquisition entity; Garboden grantee identification requires reconciliation' and 'Compare trustee deed and settlement with TLH entity record.'"
+    },
+    {
+      "id": "CR-005",
+      "file": "retrospective-justice-foreclosure-forensics.html",
+      "location": "Side-by-side table — Accounting & Right of Redemption row (lines ~863-867)",
+      "assertion_removed": "Phase 2 significance 'Weaponized prior confidential litigation strategy against former client'",
+      "replacement": "Prior pleading strategies in separate matters established; whether any confidential litigation strategy was used against former client in 17CV38591 is unverified; motion filed after counsel withdrew and papers served on withdrawn counsel (ORCP 9 / ORS 9.390)",
+      "evidence_class": "A-V (pleading inventory) + C (confidential information use unverified)",
+      "reason": "Correction Log (Contradictory Positions D4-D7) states: 'Similarity is a research lead, not proof of merit, confidential information use or ethics violation' and 'Do not infer nondisclosure or invalidity from absence of evidence.'"
+    },
+    {
+      "id": "CR-006",
+      "file": "retrospective-justice-foreclosure-forensics.html",
+      "location": "Docket table — 17CV43937 row (lines ~983-987)",
+      "assertion_removed": "Case caption 'U.S. Bank N.A. v. Matheson, Turning Leaf Homes, LLC, et al.'; description 'Prosecuted by Myers (ZBS Law) for institutional trustee against former client Turning Leaf Homes, LLC'",
+      "replacement": "Case caption corrected to 'U.S. Bank N.A. v. Anna Marie Matheson and Mark Matheson, Wells Fargo Bank, unknown parties'; description reframed as independent lender-side comparator, not a former-client case; TLH was NOT a defendant",
+      "evidence_class": "A-V (inspected foreclosure caption)",
+      "reason": "INTEGRATION_NOTES confirms: 'Turning Leaf Homes was not a defendant in 17CV43937. The inspected foreclosure caption lists Anna Marie Matheson, Mark Matheson, Wells Fargo Bank and unknown interest holders.' Correction Log (Case Master D92) matches."
+    }
+  ],
+  "files_integrated": [
+    {
+      "id": "FI-001",
+      "source": "comparative-institutional-histories.html",
+      "destination": "/home/annika/projects/efos-cloud-os/comparative-institutional-histories.html",
+      "workstream": "4 — Comparative Institutional Histories (Matheson, Norby, comparators)",
+      "sha256": "c74557503f427d4574f753e527f5bc185cc88d2287e752010247f244f96f88ab",
+      "status": "Integated as-is from handoff ZIP (verified)",
+      "notes": "Includes Matheson chronology, Norby Dec 29 2017 successful writ-of-review counterexample, comparator matrix with filter controls, environmental reconciliation section, validation plan with evidence gaps, and representation-scope correction"
+    },
+    {
+      "id": "FI-002",
+      "source": "sources/Chapin_Bluff_Stormwater_Report.md",
+      "destination": "/home/annika/projects/efos-cloud-os/Chapin_Bluff_Stormwater_Report.md",
+      "sha256": "0b7f740c1bd448195bc6a996607bc36ab849ef47f9dfd8fb1ade92b66321adb8",
+      "status": "Integrated — stormwater terrain analysis with bounded model (87 vs 2,095 ft³, 0.40 vs 1.61 ft max depths)",
+      "evidence_class": "A-R",
+      "notes": "Category 4 is modeled surface routing only, not billing determination. 1 m LiDAR cannot resolve private pipe or curb capture. No observed storm/ponding/capture in run."
+    },
+    {
+      "id": "FI-003",
+      "source": "sources/Basin_Pilot_Findings.md",
+      "destination": "/home/annika/projects/efos-cloud-os/Basin_Pilot_Findings.md",
+      "sha256": "e17f6afab8f9a3a6bb3eb9b97850925ed2c5efafb93c88371cb79a73460e5a8",
+      "status": "Integrated — frozen pilot baseline, NOT corrected data release",
+      "notes": "26 documentary units, 25 coded handoffs, 6 review events. Seven repeated OC10 uses are dependent transmissions, not seven errors or independent checks."
+    },
+    {
+      "id": "FI-004",
+      "source": "sources/FORMAL REMEDIES AND PRACTICAL ACCESS.pdf",
+      "destination": "/home/annika/projects/efos-cloud-os/FORMAL_REMEDIES_AND_PRACTICAL_ACCESS.pdf",
+      "sha256": "51bfbfdd0521cae06117162e26ed8bb732591d05b35b7972afe2a8f2d7bd7b73",
+      "status": "Integrated — research reference document",
+      "evidence_class": "B"
+    },
+    {
+      "id": "FI-005",
+      "source": "sources/basin_pilot_counts.py",
+      "destination": "/home/annika/projects/efos-cloud-os/basin_pilot_counts.py",
+      "sha256": "57b2a1371a332e87333df3933495c59d1a19b534624768d2c09c631c8fbe44a4",
+      "status": "Integrated — Python script for basin pilot counts (read-only reference)",
+      "notes": "Do not execute without versioned log and reviewer. Frozen counts preserved."
+    },
+    {
+      "id": "FI-006",
+      "source": "Baron_Litigation_Tracker_Corrected.xlsx",
+      "destination": "/home/annika/projects/efos-cloud-os/foreclosure_commons/Baron_Entity_Litigation_Tracker_Master.xlsx",
+      "sha256": "87e2ac7ccccfc28bac681b10af5a4ad56e5df5bb6384c514deb09ee40f71b42e",
+      "status": "Replaced publication workbook with 7-sheet privacy-appropriate derivative (excludes internal Research Leads & Corrections and Correction Log sheets)",
+      "notes": "Original 9-sheet version preserved at /home/annika/Evidence_Vault/Internal_Research/Baron_Litigation_Tracker_Corrected_FULL_9SHEET_20261207.xlsx. The 7 substantive sheets (Case Master, Myers Conflict Map, Bankruptcy Events, Entity & Person Reference, Fite LLC BK Key Docs, Myers Pleadings Inventory, Contradictory Positions) have identical cell counts to the original existing workbook (674, 65, 64, 119, 51, 380, 34). All corrections in the Correction Log have been applied to the respective sheets."
+    }
+  ],
+  "files_preserved_not_committed": [
+    "sources/Basin_Pilot_Evidence.xlsx — frozen pilot evidence, kept outside publication for primary source review",
+    "sources/basin_pilot_counts.py — computational reference, kept in repo but flagged for versioned logging before execution",
+    "Internal source URLs (Drive locators, Julius.ai sessions, ChatGPT library shares) — kept in evidence vault, not in public pages"
+  ],
+  "pending_questions": [
+    "Q-001: Exact grantee identity on Trustee Deed 2016-031273 (TLH vs TLH III) — reconcile against recorded deed",
+    "Q-002: Myers lender-side transition date (earliest signed filing) — researcher reports by late 2016, exact date pending",
+    "Q-003: Matheson 17CV43937 final foreclosure disposition and CERT role — records not yet retrieved",
+    "Q-004: Norby 17CV25621 remand outcome and Wetzel opinion text extraction — pending source registration",
+    "Q-005: Later PurpleAir AQI report primary source — register and hash before promoting evidence class",
+    "Q-006: Stormwater model computational artifacts — register original scripts and register linkage",
+    "Q-007: 2024 smoke-test calendar and field logs — verify advance scheduling as counter-evidence to retaliation hypothesis",
+    "Q-008: Fitch v. Turning Leaf Homes caption clarification (TLH vs TLH IV) — exact filings pending verification",
+    "Q-009: Hiday separate TLH/Fite caption (18CV51697) — verify parties and judgment details",
+    "Q-010: Sixth DOGAMI publication — identify separately (Antigravity reported six local publications)",
+    "Q-011: Oxbow sheriff-sale/redemption-right acquisition/waiver source registration — pending",
+    "Q-012: Latvian pilot — 3 partial individualized answers, 6 no individualized answer located; separate jurisdiction, no pooled prevalence"
+  ],
+  "legal_basin_baseline": {
+    "documentary_units": 26,
+    "coded_handoffs": 25,
+    "review_events": 6,
+    "note": "Seven repeated OC10 uses are dependent transmissions, not seven errors or independent checks. Assignment to OC11, original complaint/judgment/recorded sale certificate OC10. August 2026 reformation order distinct from recorder implementation."
+  },
+  "environmental_baselines": {
+    "landsat": {
+      "center_contrasts": "+7.02 to +17.31°F (12/12 scenes)",
+      "mean_contrasts": "+7.74 to +16.19°F (3x3 mean, 12/12 scenes)",
+      "note": "Same underlying scenes; no independent replication. Native thermal resolution 60-120m by sensor, resampled 30m; no parcel attribution. Preserve 2006 peak preceding alleged removal interval, non-significant heatwave amplification, daily-high vs overpass weather provenance."
+    },
+    "aerial_history": {
+      "usable_years": "15 distinct years from 1996-2024",
+      "timeline": "1996 Metro; annual 2006-14 Metro; second 2014 NAIP; 2016 NAIP; 2017 blank (excluded); 2018 OSIP; 2020 NAIP; 2022/24 OSIP; 2025-26 unverified",
+      "note": "No quantified canopy or causal attribution. July 25 2021 Landsat scene is after June 27-28 heat event."
+    },
+    "aqi": {
+      "source": "PurpleAir 15 histories, 1,931 hourly observations, 12 usable focal series",
+      "closest_sensor": "CNL-PA1 at 2.78 km",
+      "peak_reconstructed_aqi": 108,
+      "screenshot_value": "91 at 08:45 PST Nov 1 2026 (neither verified nor contradicted)",
+      "cams_estimate": 79,
+      "note": "Independently reconstructed PM2.5 NowCasts, not official AQI. Keep CAMS and sensor-derived estimates separate. No eligible sensor within 1 km; no confirmed local trapping or inversion."
+    },
+    "stormwater": {
+      "chaphin_storage": "87 ft³ modeled",
+      "bluff_storage": "2,095 ft³ modeled",
+      "max_depression_depth": "0.40 ft (Chapin) / 1.61 ft (Bluff)",
+      "category": "4 — modeled surface routing only, not billing determination",
+      "note": "1 m LiDAR cannot resolve private pipe or curb capture. No observed storm/ponding/capture in run. Chapin principal depression 80.5 ft³."
+    }
+  },
+  "access_control_improvements": {
+    "note": "Recorded under P1.14 in UNFINISHED_BUSINESS.md. No authentication redesign performed per authorization.",
+    "gap_demonstrated": "Executive-Function-OS/executivefunctionos.com is a PUBLIC GitHub repo with NO password protection. Vercel deployment uses security headers only (X-Content-Type-Options, X-Frame-Options, X-XSS-Protection). No middleware, .htpasswd, or HTTP Basic Auth.",
+    "canonical_workspace": "erikssonaicloud-gif/efos-cloud-os is the private workspace with client-side passcode gate. All accountability research resides here.",
+    "deferred_paths_in_case_vault": "6 of 7 deferred paths (foreclosure_commons/, oregon-city-accountability-research.html, forensic-microclimate.html, privity.html, privity-paradox.html, retrospective-justice-foreclosure-forensics.html) exist in efos-cloud-os; radar.html exists only in case_vault (commit 64c16cd)",
+    "recommended_action": "If accountability research must be published from exec repo, either (a) add Vercel HTTP Basic Auth to that deployment, or (b) remove case-specific content from the public repo. Not blocking for local reconciliation."
+  }
+}
